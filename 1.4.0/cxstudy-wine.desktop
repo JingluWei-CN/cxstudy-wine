@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=cxstudy-wine
+Name[zh_CN]=学习通
+Exec=/usr/bin/lib/cxstudy-wine/cxstudy/cxstudy-wine-master-1.4.0.zip/1.4.0/1.4.0/cxstudy.exe %U
+StartupNotify=true
+Terminal=false
+Icon=//usr/bin/lib/cxstudy-wine/cxstudy/cxstudy-wine-master-1.4.0.zip/1.4.0/R-C.jpg
+Type=Application
+Categories=Utility;
+Comment=CXstudy Wine
+Comment[zh_CN]=学习通
