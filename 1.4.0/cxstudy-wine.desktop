@@ -2,8 +2,8 @@
 version=1.0
 Name=cxstudy-wine
 Name[zh_CN]=学习通
-Exec=bash -c 'WINEPREFIX=~/.wine wine /usr/bin/lib/cxstudy-wine/cxstudy/cxstudy-wine/1.4.0/cxstudy.exe'
-Icon=/usr/bin/lib/cxstudy-wine/cxstudy/cxstudy-wine/1.4.0/R-C.jpg
+Exec=bash -c 'WINEPREFIX=~/.wine wine /usr/bin/lib/cxstudy-wine/1.4.0/cxstudy.exe'
+Icon=/usr/bin/lib/cxstudy-wine/1.4.0/R-C.jpg
 Type=Application
 Categories=Application;
 Comment=CXstudy Wine
