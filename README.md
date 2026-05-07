@@ -52,7 +52,7 @@
       "Microsoft YaHei"="Noto Sans CJK SC"
       ```
      - 在终端中运行`winecfg`，调整缩放等选项。
-     - 在应用软件启动器中找到学习通，并运行。如果在应用软件启动器中无法找到学习通，请打开`/usr/share/applications`目录中寻找`cxsudy-wine.desktop`文件。
+     - 在应用软件启动器中找到学习通，并运行。如果在应用软件启动器中无法找到学习通，请打开`/usr/share/applications`目录中寻找`cxstudy-wine.desktop`文件。
 
 
 ### 其他Linux发行版（如Ubuntu）
@@ -74,7 +74,7 @@
 
 2. **下载并配置学习通应用**:
    - 从本项目仓库或者其他可靠来源下载学习通Windows版压缩包。
-   - 将此压缩包解压在指定的用户目录（最好是在`./wine/drive_c/Program Files`文件夹内。
+   - 将此压缩包解压在指定的用户目录（最好是在`./wine/drive_c/Program Files`文件夹内)。
    - 可能需要手动配置Wine环境变量或注册表项以确保应用正常运行，具体配置方法可参考项目文档或社区讨论，字体替换请参考Arch Linux安装方式中的方法。
    - 使用`chmod`对该项目文件夹进行赋权后，运行文件夹下的`cxstudy.exe`启动应用。
 
