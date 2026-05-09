@@ -6,7 +6,15 @@
 
 ## 项目地址
 
-- **Git仓库地址**: [https://gitcode.com/JingluWei_chn/cxstudy-wine.git](https://gitcode.com/JingluWei_chn/cxstudy-wine.git)
+- **Git仓库地址**: 
+
+	[https://gitcode.com/JingluWei_chn/cxstudy-wine.git](https://gitcode.com/JingluWei_chn/cxstudy-wine.git) 
+
+	[https://github.com/JingluWei-CN/cxstudy-wine.git](https://github.com/JingluWei-CN/cxstudy-wine.git)
+ 
+ - **AUR仓库地址**:
+ 	
+    [https://aur.archlinux.org/packages/cxstudy-wine](https://aur.archlinux.org/packages/cxstudy-wine)
 
 ## 安装指南
 
